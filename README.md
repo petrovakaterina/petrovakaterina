@@ -1,16 +1,15 @@
-## Hi there 👋
+ I am a BI/Data Analyst with a background in scientific research and experience in data analysis.
 
-<!--
-**petrovakaterina/petrovakaterina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### My interests include:
+• Data analysis and visualization
 
-Here are some ideas to get you started:
+• SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• BI dashboards
+
+• Python for data analysis
+
+• Data processing and automation
+
+#### Tools:
+SQL | Python | ClickHouse | Yandex DataLens | Apache Superset | PySpark | 
