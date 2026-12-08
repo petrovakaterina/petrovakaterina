@@ -12,4 +12,4 @@
 • Data processing and automation
 
 #### Tools:
-SQL | Python | ClickHouse | Yandex DataLens | Apache Superset | PySpark | 
+SQL | Python | ClickHouse | DataLens | Superset | PySpark | Airflow
