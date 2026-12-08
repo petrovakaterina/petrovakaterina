@@ -1,7 +1,12 @@
-#### I am a BI/Data Analyst with a background in scientific research. 
+#### Hi! I am Ekaterina Petrova.
 
-As a former scientist in physical and chemical studies, I developed a rigorous approach to data: from validation and cleaning to pattern detection and evidence‑based conclusions. My work required high attention to detail, proactive problem‑solving, and extensive independent research. I routinely processed and interpreted large volumes of experimental data, turning findings into actionable insights. I authored 5 scientific articles and presented my results at scientific conferences. 
-This background gave me a strong foundation in data handling and evidence‑based reasoning, which naturally led me to transition into data analytics. I’m particularly interested in tasks where decisions are driven by data.
+### BI/Data Analyst | Former Scientist (Physical & Chemical Studies)
+
+- Background in scientific research with end‑to‑end data workflows: validation, cleaning, analysis, and evidence‑based reporting.
+
+- 5 published scientific articles; conference presentations. Strong focus on reproducible results and communicating insights to diverse audiences.
+
+- Drawn to data‑driven decision‑making and building analytical outputs that directly support business actions.
 
 #### My interests include:
 • Data analysis and visualization
